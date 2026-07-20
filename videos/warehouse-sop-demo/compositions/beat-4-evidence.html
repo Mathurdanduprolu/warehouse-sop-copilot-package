@@ -1,0 +1,64 @@
+<template>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    #beat-4-evidence { font-family:Inter,ui-sans-serif,system-ui,sans-serif; color:#17211F; }
+    #beat-4-evidence .b4-fill { position:absolute; inset:0; background:linear-gradient(118deg,#0C2925,#102F2B 56%,#24564D); }
+    #beat-4-evidence .b4-glow { position:absolute; width:880px; height:880px; left:-300px; top:-330px; border-radius:50%; background:radial-gradient(circle,rgba(230,168,47,.16),transparent 68%); }
+    #beat-4-evidence .b4-title { position:absolute; left:110px; top:50px; font-family:Georgia,"Times New Roman",serif; font-size:80px; line-height:1.05; font-weight:700; color:#FFFFFF; letter-spacing:-.035em; }
+    #beat-4-evidence .b4-sub { position:absolute; left:112px; top:143px; color:#CAD7D3; font-size:17px; font-weight:800; text-transform:uppercase; letter-spacing:.14em; }
+    #beat-4-evidence .b4-split { position:absolute; left:110px; right:110px; top:204px; bottom:84px; display:grid; grid-template-columns:1fr 0fr; gap:0; }
+    #beat-4-evidence .b4-left,.b4-right { position:relative; min-width:0; overflow:hidden; }
+    #beat-4-evidence .b4-left { border-radius:12px; background:#EDF0EB; padding:52px 52px; }
+    #beat-4-evidence .b4-label { color:#62706D; font-size:16px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    #beat-4-evidence .b4-claim { margin-top:12px; color:#102F2B; font-family:Georgia,"Times New Roman",serif; font-size:38px; line-height:1.14; font-weight:700; max-width:720px; }
+    #beat-4-evidence .b4-stack { position:absolute; left:52px; right:52px; top:182px; height:470px; }
+    #beat-4-evidence .b4-cite { position:absolute; left:0; right:0; height:132px; padding:22px 26px; border:1px solid #DCE1DE; border-left:5px solid #E6A82F; border-radius:8px; background:#F8F9F6; box-shadow:0 16px 36px rgba(16,47,43,.13); transform-origin:50% 0; }
+    #beat-4-evidence .b4-cite:nth-child(1){top:0}.b4-cite:nth-child(2){top:148px}.b4-cite:nth-child(3){top:296px}
+    #beat-4-evidence .b4-cite-title { color:#102F2B; font-size:20px; line-height:1.2; font-weight:800; }
+    #beat-4-evidence .b4-cite-copy { margin-top:9px; color:#52615E; font-size:17px; line-height:1.35; }
+    #beat-4-evidence .b4-sop { color:#9A5A14; margin-right:8px; }
+    #beat-4-evidence .b4-wire { position:absolute; left:26px; top:131px; width:3px; height:320px; background:#E6A82F; transform-origin:top; }
+    #beat-4-evidence .b4-right { border-radius:12px; background:#F8F9F6; padding:52px; opacity:0; }
+    #beat-4-evidence .b4-question { margin-top:34px; min-height:96px; padding:24px 26px; border:1px solid #DCE1DE; border-left:5px solid #E6A82F; border-radius:8px; background:#FFFFFF; color:#102F2B; font-size:27px; line-height:1.42; font-weight:700; }
+    #beat-4-evidence .b4-response { margin-top:34px; padding:30px; border-radius:8px; background:#FFFFFF; border:1px solid #DCE1DE; box-shadow:0 8px 24px rgba(16,47,43,.08); overflow:hidden; }
+    #beat-4-evidence .b4-response h2 { font-family:Georgia,"Times New Roman",serif; color:#102F2B; font-size:36px; line-height:1.16; font-weight:700; }
+    #beat-4-evidence .b4-warning { margin-top:28px; padding-top:18px; border-top:1px solid #DCE1DE; color:#9A5A14; font-size:18px; font-weight:800; display:flex; gap:11px; align-items:center; }
+    #beat-4-evidence .b4-warn-dot { width:14px; height:14px; background:#E6A82F; border-radius:3px; transform:rotate(45deg); }
+    #beat-4-evidence .b4-divider { position:absolute; top:0; bottom:0; left:50%; width:3px; background:#E6A82F; opacity:0; }
+  </style>
+  <div id="beat-4-evidence" data-composition-id="beat-4-evidence" data-duration="6.4" data-width="1920" data-height="1080" style="width:1920px;height:1080px;position:relative;overflow:hidden;">
+    <div class="b4-fill"></div><div class="b4-glow" data-layout-allow-overflow></div>
+    <h1 class="b4-title">Evidence, with safe boundaries.</h1><div class="b4-sub">Traceable retrieval · Explicit abstention</div>
+    <div class="b4-split">
+      <section class="b4-left"><div class="b4-label">Evidence used</div><div class="b4-claim">Every operational claim links back to an SOP.</div><div class="b4-stack"><div class="b4-wire"></div>
+        <article class="b4-cite"><div class="b4-cite-title"><span class="b4-sop">SOP-006</span>Damaged or Short Shipment Handling</div><div class="b4-cite-copy">Place damaged inbound freight on hold and record the exception.</div></article>
+        <article class="b4-cite"><div class="b4-cite-title"><span class="b4-sop">SOP-004</span>Unloading Inbound Shipments</div><div class="b4-cite-copy">Move nonconforming pallets to the designated quality-hold location.</div></article>
+        <article class="b4-cite"><div class="b4-cite-title"><span class="b4-sop">Supporting excerpt</span>Quality disposition</div><div class="b4-cite-copy">Quality reviews the documented damage before the load returns to flow.</div></article>
+      </div></section>
+      <div class="b4-divider"></div>
+      <section class="b4-right"><div class="b4-label">Unsupported question</div><div class="b4-question"><span id="beat-4-evidence-query"></span><span id="beat-4-evidence-cursor">|</span></div><div class="b4-response"><h2>I couldn’t verify that from the NCDC SOP library.</h2><div class="b4-warning"><span class="b4-warn-dot"></span>Evidence not verified</div></div></section>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var BEAT=6.4;
+      window.__timelines=window.__timelines||{};
+      var root=document.getElementById("beat-4-evidence"),tl=gsap.timeline({paused:true});
+      if(!root){window.__timelines["beat-4-evidence"]=tl;return;}
+      var split=root.querySelector(".b4-split"),left=root.querySelector(".b4-left"),right=root.querySelector(".b4-right"),divider=root.querySelector(".b4-divider"),cards=root.querySelectorAll(".b4-cite"),wire=root.querySelector(".b4-wire"),response=root.querySelector(".b4-response"),warning=root.querySelector(".b4-warning"),query=document.getElementById("beat-4-evidence-query"),cursor=document.getElementById("beat-4-evidence-cursor"),text="What is tomorrow’s weather?";
+      tl.fromTo(cards,{opacity:0,y:120,rotation:function(i){return[-7,6,-4][i];},scale:.88},{opacity:1,y:0,rotation:0,scale:1,duration:.72,stagger:.28,ease:"back.out(1.4)"},0)
+        .fromTo(wire,{scaleY:0},{scaleY:1,duration:.9,ease:"power1.out"},1.1)
+        .to(split,{gridTemplateColumns:"1fr 1fr",gap:40,duration:.75,ease:"expo.inOut"},2.4)
+        .to(left,{paddingLeft:38,paddingRight:38,duration:.75,ease:"expo.inOut"},2.4)
+        .fromTo(right,{opacity:0,x:120},{opacity:1,x:0,duration:.68,ease:"power4.out"},2.48)
+        .fromTo(divider,{opacity:0,scaleY:.2},{opacity:1,scaleY:1,duration:.5,ease:"power3.out"},2.55);
+      for(var i=1;i<=text.length;i++){tl.set(query,{textContent:text.slice(0,i)},3+(i-1)*(1.1/(text.length-1)));}
+      tl.set(cursor,{opacity:0},4.15)
+        .fromTo(response,{opacity:0,y:48,clipPath:"inset(0 0 100% 0)"},{opacity:1,y:0,clipPath:"inset(0 0 0% 0)",duration:.62,ease:"expo.out"},4.4)
+        .fromTo(warning,{opacity:0,x:-30},{opacity:1,x:0,duration:.45,ease:"power3.out"},4.78)
+        .to(split,{scale:1.045,x:-16,duration:3.75,ease:"none"},2.6)
+        .to(root.querySelector(".b4-fill"),{filter:"brightness(.74)",duration:.35,ease:"power2.in"},6.05);
+      window.__timelines["beat-4-evidence"]=tl;
+    })();
+  </script>
+</template>

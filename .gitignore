@@ -1,0 +1,12 @@
+node_modules/
+dist/
+**/dist/
+coverage/
+infra/cdk.out/
+cdk.out/
+.env
+.env.*
+!.env.example
+frontend/public/config.json
+.DS_Store
+*.log

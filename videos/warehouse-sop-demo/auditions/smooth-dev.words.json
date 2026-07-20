@@ -1,0 +1,68 @@
+[
+  {
+    "id": "w0",
+    "text": "Warehouse",
+    "start": 0.219,
+    "end": 0.659
+  },
+  {
+    "id": "w1",
+    "text": "decisions",
+    "start": 0.719,
+    "end": 1.36
+  },
+  {
+    "id": "w2",
+    "text": "move",
+    "start": 1.399,
+    "end": 1.599
+  },
+  {
+    "id": "w3",
+    "text": "fast.",
+    "start": 1.639,
+    "end": 2.099
+  },
+  {
+    "id": "w4",
+    "text": "The",
+    "start": 3.179,
+    "end": 3.259
+  },
+  {
+    "id": "w5",
+    "text": "procedure",
+    "start": 3.319,
+    "end": 3.819
+  },
+  {
+    "id": "w6",
+    "text": "still",
+    "start": 3.879,
+    "end": 4.019
+  },
+  {
+    "id": "w7",
+    "text": "has",
+    "start": 4.079,
+    "end": 4.219
+  },
+  {
+    "id": "w8",
+    "text": "to",
+    "start": 4.219,
+    "end": 4.299
+  },
+  {
+    "id": "w9",
+    "text": "be",
+    "start": 4.319,
+    "end": 4.42
+  },
+  {
+    "id": "w10",
+    "text": "right.",
+    "start": 4.48,
+    "end": 4.739
+  }
+]

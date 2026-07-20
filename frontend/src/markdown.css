@@ -1,0 +1,64 @@
+.answer-markdown {
+  color: #273633;
+}
+
+.answer-markdown > :first-child { margin-top: 0; }
+.answer-markdown > :last-child { margin-bottom: 0; }
+.answer-markdown p { margin: 0.65em 0; }
+
+.answer-markdown h1,
+.answer-markdown h2,
+.answer-markdown h3,
+.answer-markdown h4 {
+  color: #173c36;
+  line-height: 1.25;
+  margin: 1.1em 0 0.45em;
+}
+
+.answer-markdown h1 { font-size: 1.35rem; }
+.answer-markdown h2 { font-size: 1.2rem; }
+.answer-markdown h3,
+.answer-markdown h4 { font-size: 1.05rem; }
+
+.answer-markdown ul,
+.answer-markdown ol {
+  margin: 0.6em 0 0.9em;
+  padding-left: 1.5rem;
+}
+
+.answer-markdown li {
+  margin: 0.38em 0;
+  padding-left: 0.2rem;
+}
+
+.answer-markdown li::marker {
+  color: #b77d0b;
+  font-weight: 800;
+}
+
+.answer-markdown strong {
+  color: #102f2b;
+  font-weight: 800;
+}
+
+.answer-markdown code {
+  background: #edf2ef;
+  border: 1px solid #d7dfdb;
+  border-radius: 4px;
+  padding: 0.08em 0.35em;
+  font-size: 0.9em;
+}
+
+.answer-markdown blockquote {
+  margin: 0.8em 0;
+  padding: 0.15em 1em;
+  border-left: 3px solid #e6a82f;
+  background: #faf7ef;
+  color: #4e5d59;
+}
+
+.answer-markdown hr {
+  border: 0;
+  border-top: 1px solid #dce1de;
+  margin: 1.1em 0;
+}

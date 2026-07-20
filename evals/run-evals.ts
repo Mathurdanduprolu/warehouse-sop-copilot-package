@@ -1,0 +1,11 @@
+import { readFile } from 'node:fs/promises';
+type Case = { id: string; question: string; expectedSopIds: string[]; expectedAbstention: boolean; domain?: string };
+async function main() {
+  const token = process.env.TEST_ACCESS_TOKEN; const arg = process.argv.indexOf('--api-url'); const apiUrl = arg >= 0 ? process.argv[arg + 1] : '';
+  if (!token || !apiUrl) throw new Error('Provide --api-url and TEST_ACCESS_TOKEN (the token is never written to disk).');
+  const cases = (await readFile(new URL('./dataset.jsonl', import.meta.url), 'utf8')).trim().split('\n').map((line) => JSON.parse(line) as Case); const results: Array<{ ok: boolean; cited: boolean; hit: boolean; abstention: boolean; latency: number; error: boolean }> = [];
+  for (const item of cases) { const started = Date.now(); try { const response = await fetch(`${apiUrl}/chat`, { method: 'POST', headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' }, body: JSON.stringify({ question: item.question, domain: item.domain ?? 'All' }) }); if (!response.ok) throw new Error(String(response.status)); const body = await response.json() as any; const ids = new Set((body.citations ?? []).map((c: any) => c.sopId)); const grounded = !item.expectedAbstention; results.push({ ok: Boolean(body.answer), cited: !grounded || body.citations?.length > 0, hit: !grounded || item.expectedSopIds.some((id) => ids.has(id)), abstention: body.abstained === item.expectedAbstention, latency: Date.now() - started, error: false }); } catch { results.push({ ok: false, cited: false, hit: false, abstention: false, latency: Date.now() - started, error: true }); } }
+  const pct = (key: keyof typeof results[number]) => 100 * results.filter((r) => r[key] === true).length / results.length; const times = results.map((r) => r.latency).sort((a,b) => a-b); const percentile = (p: number) => times[Math.min(times.length - 1, Math.floor(times.length * p))]; console.log(JSON.stringify({ cases: results.length, answerSuccessPct: pct('ok'), citationCoveragePct: pct('cited'), expectedSopHitPct: pct('hit'), abstentionAccuracyPct: pct('abstention'), errorRatePct: pct('error'), p50LatencyMs: percentile(.5), p95LatencyMs: percentile(.95) }, null, 2));
+}
+
+void main();

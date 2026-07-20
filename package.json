@@ -1,0 +1,27 @@
+{
+  "name": "warehouse-sop-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["infra", "backend", "frontend"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "clean": "rm -rf dist backend/dist frontend/dist infra/cdk.out",
+    "build:kb": "node scripts/build-knowledge-base.mjs",
+    "lint": "eslint . --max-warnings=0 && npm run typecheck",
+    "typecheck": "tsc -p backend/tsconfig.json --noEmit && tsc -p frontend/tsconfig.json --noEmit && tsc -p infra/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "build": "npm run build:kb && npm run build -w backend && npm run build -w frontend && npm run build -w infra",
+    "synth": "npm run build:kb && npm run synth -w infra",
+    "eval": "tsx evals/run-evals.ts",
+    "audit:prod": "npm audit --omit=dev --audit-level=high"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@types/node": "22.19.3",
+    "eslint": "9.39.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.50.0",
+    "vitest": "4.0.16"
+  }
+}

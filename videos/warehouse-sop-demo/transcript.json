@@ -1,0 +1,386 @@
+[
+  {
+    "id": "w0",
+    "text": "Warehouse",
+    "start": 0.119,
+    "end": 0.479
+  },
+  {
+    "id": "w1",
+    "text": "decisions",
+    "start": 0.539,
+    "end": 0.959
+  },
+  {
+    "id": "w2",
+    "text": "move",
+    "start": 1.039,
+    "end": 1.199
+  },
+  {
+    "id": "w3",
+    "text": "fast.",
+    "start": 1.259,
+    "end": 1.639
+  },
+  {
+    "id": "w4",
+    "text": "The",
+    "start": 2.059,
+    "end": 2.119
+  },
+  {
+    "id": "w5",
+    "text": "procedure",
+    "start": 2.18,
+    "end": 2.599
+  },
+  {
+    "id": "w6",
+    "text": "still",
+    "start": 2.679,
+    "end": 2.859
+  },
+  {
+    "id": "w7",
+    "text": "has",
+    "start": 2.939,
+    "end": 3.059
+  },
+  {
+    "id": "w8",
+    "text": "to",
+    "start": 3.099,
+    "end": 3.159
+  },
+  {
+    "id": "w9",
+    "text": "be",
+    "start": 3.199,
+    "end": 3.24
+  },
+  {
+    "id": "w10",
+    "text": "right.",
+    "start": 3.379,
+    "end": 3.659
+  },
+  {
+    "id": "w11",
+    "text": "Ask",
+    "start": 4.259,
+    "end": 4.5
+  },
+  {
+    "id": "w12",
+    "text": "in",
+    "start": 4.559,
+    "end": 4.639
+  },
+  {
+    "id": "w13",
+    "text": "operational",
+    "start": 4.799,
+    "end": 5.299
+  },
+  {
+    "id": "w14",
+    "text": "language,",
+    "start": 5.38,
+    "end": 5.859
+  },
+  {
+    "id": "w15",
+    "text": "and",
+    "start": 6.279,
+    "end": 6.379
+  },
+  {
+    "id": "w16",
+    "text": "search",
+    "start": 6.519,
+    "end": 6.719
+  },
+  {
+    "id": "w17",
+    "text": "the",
+    "start": 6.779,
+    "end": 6.839
+  },
+  {
+    "id": "w18",
+    "text": "curated",
+    "start": 6.94,
+    "end": 7.339
+  },
+  {
+    "id": "w19",
+    "text": "S",
+    "start": 7.559,
+    "end": 7.619
+  },
+  {
+    "id": "w20",
+    "text": "O",
+    "start": 7.679,
+    "end": 7.699
+  },
+  {
+    "id": "w21",
+    "text": "P",
+    "start": 7.819,
+    "end": 7.98
+  },
+  {
+    "id": "w22",
+    "text": "library.",
+    "start": 8.099,
+    "end": 8.599
+  },
+  {
+    "id": "w23",
+    "text": "The",
+    "start": 8.92,
+    "end": 8.979
+  },
+  {
+    "id": "w24",
+    "text": "answer",
+    "start": 9.079,
+    "end": 9.319
+  },
+  {
+    "id": "w25",
+    "text": "returns",
+    "start": 9.38,
+    "end": 9.78
+  },
+  {
+    "id": "w26",
+    "text": "as",
+    "start": 9.819,
+    "end": 9.9
+  },
+  {
+    "id": "w27",
+    "text": "clear",
+    "start": 10,
+    "end": 10.199
+  },
+  {
+    "id": "w28",
+    "text": "steps—formatted",
+    "start": 10.239,
+    "end": 11
+  },
+  {
+    "id": "w29",
+    "text": "for",
+    "start": 11.019,
+    "end": 11.099
+  },
+  {
+    "id": "w30",
+    "text": "action,",
+    "start": 11.219,
+    "end": 11.559
+  },
+  {
+    "id": "w31",
+    "text": "and",
+    "start": 12.079,
+    "end": 12.159
+  },
+  {
+    "id": "w32",
+    "text": "grounded",
+    "start": 12.239,
+    "end": 12.539
+  },
+  {
+    "id": "w33",
+    "text": "in",
+    "start": 12.559,
+    "end": 12.619
+  },
+  {
+    "id": "w34",
+    "text": "retrieved",
+    "start": 12.679,
+    "end": 13.059
+  },
+  {
+    "id": "w35",
+    "text": "evidence.",
+    "start": 13.159,
+    "end": 13.619
+  },
+  {
+    "id": "w36",
+    "text": "Every",
+    "start": 14.319,
+    "end": 14.559
+  },
+  {
+    "id": "w37",
+    "text": "answer",
+    "start": 14.659,
+    "end": 14.92
+  },
+  {
+    "id": "w38",
+    "text": "exposes",
+    "start": 15,
+    "end": 15.46
+  },
+  {
+    "id": "w39",
+    "text": "its",
+    "start": 15.5,
+    "end": 15.639
+  },
+  {
+    "id": "w40",
+    "text": "S",
+    "start": 15.819,
+    "end": 15.839
+  },
+  {
+    "id": "w41",
+    "text": "O",
+    "start": 15.92,
+    "end": 16
+  },
+  {
+    "id": "w42",
+    "text": "P",
+    "start": 16.1,
+    "end": 16.18
+  },
+  {
+    "id": "w43",
+    "text": "evidence.",
+    "start": 16.26,
+    "end": 16.719
+  },
+  {
+    "id": "w44",
+    "text": "Outside",
+    "start": 17.319,
+    "end": 17.68
+  },
+  {
+    "id": "w45",
+    "text": "that",
+    "start": 17.719,
+    "end": 17.819
+  },
+  {
+    "id": "w46",
+    "text": "evidence,",
+    "start": 17.879,
+    "end": 18.34
+  },
+  {
+    "id": "w47",
+    "text": "the",
+    "start": 18.719,
+    "end": 18.799
+  },
+  {
+    "id": "w48",
+    "text": "copilot",
+    "start": 18.84,
+    "end": 19.26
+  },
+  {
+    "id": "w49",
+    "text": "abstains.",
+    "start": 19.319,
+    "end": 19.899
+  },
+  {
+    "id": "w50",
+    "text": "Warehouse",
+    "start": 20.52,
+    "end": 20.879
+  },
+  {
+    "id": "w51",
+    "text": "S",
+    "start": 21.059,
+    "end": 21.079
+  },
+  {
+    "id": "w52",
+    "text": "O",
+    "start": 21.119,
+    "end": 21.139
+  },
+  {
+    "id": "w53",
+    "text": "P",
+    "start": 21.299,
+    "end": 21.319
+  },
+  {
+    "id": "w54",
+    "text": "Copilot.",
+    "start": 21.399,
+    "end": 22.079
+  },
+  {
+    "id": "w55",
+    "text": "Twenty-four",
+    "start": 22.119,
+    "end": 22.699
+  },
+  {
+    "id": "w56",
+    "text": "S",
+    "start": 23.039,
+    "end": 23.059
+  },
+  {
+    "id": "w57",
+    "text": "O",
+    "start": 23.139,
+    "end": 23.159
+  },
+  {
+    "id": "w58",
+    "text": "Ps,",
+    "start": 23.359,
+    "end": 23.719
+  },
+  {
+    "id": "w59",
+    "text": "grounded",
+    "start": 23.979,
+    "end": 24.26
+  },
+  {
+    "id": "w60",
+    "text": "answers,",
+    "start": 24.34,
+    "end": 24.859
+  },
+  {
+    "id": "w61",
+    "text": "and",
+    "start": 24.92,
+    "end": 25
+  },
+  {
+    "id": "w62",
+    "text": "visible",
+    "start": 25.059,
+    "end": 25.34
+  },
+  {
+    "id": "w63",
+    "text": "evidence.",
+    "start": 25.439,
+    "end": 25.799
+  }
+]

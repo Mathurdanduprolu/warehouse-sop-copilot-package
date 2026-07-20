@@ -1,0 +1,9 @@
+Warehouse decisions move fast. The procedure still has to be right.
+
+Ask in operational language, and search the curated S O P library.
+
+The answer returns as clear steps—formatted for action, and grounded in retrieved evidence.
+
+Every answer exposes its S O P evidence. Outside that evidence, the copilot abstains.
+
+Warehouse S O P Copilot. Twenty-four S O Ps, grounded answers, and visible evidence.

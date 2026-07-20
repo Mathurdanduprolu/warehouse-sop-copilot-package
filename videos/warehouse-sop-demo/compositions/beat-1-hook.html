@@ -1,0 +1,54 @@
+<template>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    #beat-1-hook{width:1920px;height:1080px;position:relative;overflow:hidden;color:#FFFFFF;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+    #beat-1-hook-bg{position:absolute;inset:-90px;background:radial-gradient(circle at 72% 48%,#24564D 0%,#173F38 31%,#0C2925 69%);transform-origin:center}
+    #beat-1-hook-grid{position:absolute;inset:0;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:80px 80px;mask-image:linear-gradient(90deg,black,transparent 76%)}
+    #beat-1-hook-rail{position:absolute;left:108px;top:94px;width:78px;height:892px;border-left:1px solid rgba(255,255,255,.22)}
+    #beat-1-hook-logo{position:absolute;left:96px;top:92px;width:112px;height:112px;border-radius:10px;background:#E6A82F;color:#102F2B;display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:900;line-height:1;clip-path:inset(0 100% 0 0)}
+    #beat-1-hook-copy{position:absolute;left:292px;top:245px;width:1020px}
+    #beat-1-hook-eyebrow{color:#E6A82F;font-size:17px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:34px}
+    #beat-1-hook-title{font-family:Georgia,"Times New Roman",serif;font-size:112px;font-weight:700;line-height:.94;letter-spacing:-.045em}
+    #beat-1-hook-title .word{display:block;will-change:transform,opacity,filter}
+    #beat-1-hook-sub{margin-top:34px;font-size:28px;line-height:1.4;color:#FFFFFF;max-width:680px}
+    #beat-1-hook-doc{position:absolute;right:142px;top:292px;width:354px;height:466px;border-radius:12px;background:#F8F9F6;box-shadow:0 28px 70px rgba(0,18,15,.36);transform-origin:center;color:#17211F;padding:38px 34px}
+    #beat-1-hook-doc .bar{height:9px;border-radius:2px;background:#DCE1DE;margin-bottom:18px}
+    #beat-1-hook-doc .bar.amber{width:68px;background:#E6A82F;margin-bottom:35px}
+    #beat-1-hook-doc .bar:nth-of-type(3){width:88%}#beat-1-hook-doc .bar:nth-of-type(4){width:72%}#beat-1-hook-doc .bar:nth-of-type(5){width:92%}#beat-1-hook-doc .bar:nth-of-type(6){width:60%}
+    #beat-1-hook-doc-label{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#687773;margin-top:80px}
+    #beat-1-hook-doc-title{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:700;line-height:1.2;margin-top:12px}
+    #beat-1-hook-wire{position:absolute;left:1170px;top:546px;width:360px;height:120px;overflow:visible}
+    #beat-1-hook-wire path{fill:none;stroke:#E6A82F;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <div id="beat-1-hook" data-composition-id="beat-1-hook" data-duration="4.4" data-width="1920" data-height="1080">
+    <div id="beat-1-hook-bg" data-layout-allow-overflow></div><div id="beat-1-hook-grid"></div><div id="beat-1-hook-rail"></div>
+    <div id="beat-1-hook-logo">N</div>
+    <div id="beat-1-hook-copy">
+      <div id="beat-1-hook-eyebrow">Warehouse SOP Copilot</div>
+      <div id="beat-1-hook-title"><span class="word" data-layout-allow-overlap>Verify</span><span class="word" data-layout-allow-overlap>the</span><span class="word">procedure.</span></div>
+      <div id="beat-1-hook-sub">Before the next warehouse move.</div>
+    </div>
+    <svg id="beat-1-hook-wire" viewBox="0 0 360 120"><path id="beat-1-hook-wire-path" d="M5 108 C82 108 102 18 188 18 L348 18"/></svg>
+    <div id="beat-1-hook-doc"><div class="bar amber"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div id="beat-1-hook-doc-label">Verified procedure</div><div id="beat-1-hook-doc-title">Inbound handling</div></div>
+    <script>
+      (function(){
+        var BEAT=4.4;window.__timelines=window.__timelines||{};var tl=gsap.timeline({paused:true});
+        var bg=document.getElementById('beat-1-hook-bg'),grid=document.getElementById('beat-1-hook-grid'),logo=document.getElementById('beat-1-hook-logo'),copy=document.getElementById('beat-1-hook-copy'),eyebrow=document.getElementById('beat-1-hook-eyebrow'),title=document.getElementById('beat-1-hook-title'),sub=document.getElementById('beat-1-hook-sub'),doc=document.getElementById('beat-1-hook-doc'),wire=document.getElementById('beat-1-hook-wire-path');
+        if(!bg||!grid||!logo||!copy||!eyebrow||!title||!sub||!doc||!wire){window.__timelines['beat-1-hook']=tl;return}
+        var words=title.querySelectorAll('.word'),length=wire.getTotalLength();
+        tl.fromTo(bg,{x:-28,y:18,scale:1},{x:38,y:-22,scale:1.07,duration:BEAT,ease:'sine.inOut'},0)
+          .fromTo(grid,{x:-18},{x:30,duration:BEAT,ease:'none'},0)
+          .fromTo(logo,{x:-80,clipPath:'inset(0 100% 0 0)',rotation:-5},{x:0,clipPath:'inset(0 0% 0 0)',rotation:0,duration:.7,ease:'back.out(1.7)'},.15)
+          .fromTo(eyebrow,{opacity:0,y:32},{opacity:1,y:0,duration:.55,ease:'expo.out'},.34)
+          .fromTo(words,{opacity:0,x:110,filter:'blur(12px)'},{opacity:1,x:0,filter:'blur(0px)',duration:.68,stagger:.27,ease:'power3.out'},.45)
+          .fromTo(sub,{opacity:0,y:30,filter:'blur(8px)'},{opacity:1,y:0,filter:'blur(0px)',duration:.7,ease:'expo.out'},1.22)
+          .fromTo(wire,{strokeDasharray:length,strokeDashoffset:length},{strokeDashoffset:0,duration:.7,ease:'power1.out'},1.4)
+          .fromTo(doc,{opacity:0,x:90,y:30,rotationY:-8,scale:.88},{opacity:1,x:0,y:0,rotationY:0,scale:1,duration:.8,ease:'expo.out'},1.72)
+          .to(doc,{y:-16,scale:1.035,duration:1.53,ease:'sine.inOut'},2.52)
+          .to(copy,{y:-105,opacity:0,filter:'blur(14px)',duration:.35,ease:'power4.in'},4.05)
+          .to(doc,{y:-120,opacity:0,filter:'blur(14px)',duration:.35,ease:'power4.in'},4.05);
+        window.__timelines['beat-1-hook']=tl;
+      })();
+    </script>
+  </div>
+</template>

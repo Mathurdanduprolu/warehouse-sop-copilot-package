@@ -1,0 +1,5 @@
+# Cost controls
+
+Billable services are Bedrock embedding, ingestion, retrieval and generation; S3 Vectors storage/query; S3 storage/requests; Lambda duration/requests; API Gateway requests; CloudFront transfer/requests/invalidations; Cognito monthly active users; CloudWatch logs/metrics; and X-Ray traces. Actual prices vary by region, model, traffic, and current AWS pricing, so no dollar estimate is asserted.
+
+S3/S3 Vectors storage and CloudWatch logs can continue billing while idle. Request-driven compute and model services generally incur charges when invoked; confirm current service pricing and free-tier terms. Use Cost Explorer with `Project=warehouse-sop-copilot`, AWS Budgets, service usage pages, and stack outputs. Authentication, API throttling, bounded retrieval/generation, and 7-day logs constrain spend. Reserved Lambda concurrency is intentionally omitted because this account's regional concurrency quota is 10. Tear down the demo when it is no longer needed; the CDK bootstrap stack is intentionally retained.

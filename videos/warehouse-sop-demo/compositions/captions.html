@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #captions-root{position:absolute;inset:0;width:1920px;height:1080px;overflow:visible;pointer-events:none;font-family:Inter,Arial,sans-serif}
+    .caption-group{position:absolute;left:0;right:0;bottom:62px;height:86px;display:flex;align-items:center;justify-content:center;gap:14px;opacity:0;visibility:hidden;overflow:visible;text-align:center}
+    .caption-line{display:flex;align-items:center;justify-content:center;gap:11px;max-width:1580px;padding:14px 28px 15px;border-radius:20px;background:rgba(12,41,37,.93);box-shadow:0 12px 32px rgba(8,26,23,.24);border:1px solid rgba(237,240,235,.16)}
+    .caption-word{display:inline-block;color:#b8c5c0;font-size:48px;line-height:1;font-weight:650;letter-spacing:-.025em;transform-origin:50% 70%;white-space:nowrap;max-width:1600px}
+    .caption-word.emphasis{font-weight:800}
+  </style>
+  <div id="captions-root" data-composition-id="captions" data-start="0" data-duration="28" data-width="1920" data-height="1080"></div>
+  <script>
+    (function(){
+      var GROUPS=[
+        {start:.119,end:1.72,words:[['Warehouse',.119,.479,1],['decisions',.539,.959,0],['move',1.039,1.199,0],['fast.',1.259,1.639,1]]},
+        {start:2.059,end:3.76,words:[['The',2.059,2.119,0],['procedure',2.18,2.599,1],['still',2.679,2.859,0],['has',2.939,3.059,0],['to',3.099,3.159,0],['be',3.199,3.24,0],['right.',3.379,3.659,1]]},
+        {start:4.259,end:5.96,words:[['Ask',4.259,4.5,1],['in',4.559,4.639,0],['operational',4.799,5.299,1],['language,',5.38,5.859,0]]},
+        {start:6.279,end:8.70,words:[['and',6.279,6.379,0],['search',6.519,6.719,1],['the',6.779,6.839,0],['curated',6.94,7.339,1],['SOP',7.559,7.98,1],['library.',8.099,8.599,0]]},
+        {start:8.92,end:11.66,words:[['The',8.92,8.979,0],['answer',9.079,9.319,1],['returns',9.38,9.78,0],['as',9.819,9.9,0],['clear',10,10.199,1],['steps—formatted',10.239,11,1],['for',11.019,11.099,0],['action,',11.219,11.559,1]]},
+        {start:12.079,end:13.72,words:[['and',12.079,12.159,0],['grounded',12.239,12.539,1],['in',12.559,12.619,0],['retrieved',12.679,13.059,0],['evidence.',13.159,13.619,1]]},
+        {start:14.319,end:16.82,words:[['Every',14.319,14.559,0],['answer',14.659,14.92,1],['exposes',15,15.46,0],['its',15.5,15.639,0],['SOP',15.819,16.18,1],['evidence.',16.26,16.719,1]]},
+        {start:17.319,end:19.99,words:[['Outside',17.319,17.68,1],['that',17.719,17.819,0],['evidence,',17.879,18.34,0],['the',18.719,18.799,0],['copilot',18.84,19.26,1],['abstains.',19.319,19.899,1]]},
+        {start:20.52,end:22.18,words:[['Warehouse',20.52,20.879,1],['SOP',21.059,21.319,1],['Copilot.',21.399,22.079,1]]},
+        {start:22.119,end:25.90,words:[['Twenty-four',22.119,22.699,1],['SOPs,',23.039,23.719,1],['grounded',23.979,24.26,1],['answers,',24.34,24.859,0],['and',24.92,25,0],['visible',25.059,25.34,1],['evidence.',25.439,25.799,1]]}
+      ];
+      var root=document.getElementById('captions-root');
+      GROUPS.forEach(function(group,gi){
+        var wrap=document.createElement('div');wrap.className='caption-group';wrap.id='cg-'+gi;
+        var line=document.createElement('div');line.className='caption-line';wrap.appendChild(line);
+        group.words.forEach(function(word,wi){var span=document.createElement('span');span.className='caption-word'+(word[3]?' emphasis':'');span.id='cw-'+gi+'-'+wi;span.textContent=word[0];line.appendChild(span)});
+        root.appendChild(wrap);
+      });
+      var tl=gsap.timeline();
+      GROUPS.forEach(function(group,gi){
+        var el=document.getElementById('cg-'+gi);
+        gsap.set(el,{opacity:0,visibility:'hidden',y:12,scale:.985});
+        tl.set(el,{visibility:'visible'},group.start);
+        tl.to(el,{opacity:1,y:0,scale:1,duration:.22,ease:'power2.out'},group.start);
+        group.words.forEach(function(word,wi){var span=document.getElementById('cw-'+gi+'-'+wi);var strong=!!word[3];tl.fromTo(span,{color:'#b8c5c0',scale:1},{color:strong?'#F2B84B':'#EDF0EB',scale:strong?1.08:1.035,duration:.12,ease:'back.out(1.5)'},word[1]);tl.to(span,{scale:1,duration:.12,ease:'power1.out'},Math.min(word[2],group.end-.14));});
+        tl.to(el,{opacity:0,y:-8,scale:.985,duration:.12,ease:'power2.in'},group.end-.12);
+        tl.set(el,{opacity:0,visibility:'hidden'},group.end);
+      });
+      tl.seek(0);
+      window.__timelines=window.__timelines||{};window.__timelines.captions=tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,7 @@
+[p] NCDC OPERATIONS SYSTEMS
+[h1] Warehouse SOP Copilot
+[p] Sign in to search the synthetic operations library.
+[label] Email
+[label] Temporary or current password
+[button] Sign in
+[p] Synthetic demo · Not an approved operating manual

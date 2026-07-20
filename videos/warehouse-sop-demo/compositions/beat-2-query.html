@@ -1,0 +1,61 @@
+<template>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    #beat-2-query{width:1920px;height:1080px;position:relative;overflow:hidden;background:#EDF0EB;color:#17211F;font-family:Inter,ui-sans-serif,system-ui,sans-serif;perspective:1400px}
+    #beat-2-query-stage{position:absolute;left:56px;top:42px;width:1808px;height:996px;border-radius:14px;overflow:hidden;background:#F8F9F6;box-shadow:0 30px 80px rgba(16,47,43,.18);transform-origin:50% 20%}
+    #beat-2-query-header{height:76px;background:#102F2B;border-bottom:4px solid #E6A82F;color:#FFFFFF;display:flex;align-items:center;padding:0 30px;gap:18px}
+    #beat-2-query-logo{width:44px;height:44px;border-radius:7px;background:#E6A82F;color:#102F2B;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900}
+    #beat-2-query-product{font-size:22px;font-weight:800}.beat-2-query-badge{margin-left:auto;color:#CAD7D3;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    #beat-2-query-sidebar{position:absolute;left:0;top:76px;bottom:0;width:285px;background:#F7F8F5;border-right:1px solid #D6DCD7;padding:38px 28px}
+    #beat-2-query-sidebar h3{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#62706D;margin-bottom:26px}
+    .beat-2-query-process{height:66px;border-bottom:1px solid #DCE1DE;padding:12px 0;font-size:17px;font-weight:700}.beat-2-query-process.active{color:#102F2B;border-left:4px solid #E6A82F;padding-left:14px}
+    #beat-2-query-main{position:absolute;left:285px;right:0;top:76px;bottom:0;padding:74px 94px;background:#EDF0EB}
+    #beat-2-query-kicker{font-size:16px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#62706D;margin-bottom:18px}
+    #beat-2-query-heading{font-family:Georgia,"Times New Roman",serif;font-size:80px;line-height:1.16;color:#102F2B;margin-bottom:24px;letter-spacing:-.035em}#beat-2-query-heading span{display:block}
+    #beat-2-query-composer{width:1110px;height:315px;background:#FFFFFF;border-radius:10px;border-left:4px solid #E6A82F;box-shadow:0 2px 10px rgba(24,60,53,.06);padding:34px 38px;position:relative}
+    #beat-2-query-input{font-size:34px;font-weight:700;line-height:1.35;min-height:98px;color:#17211F}.beat-2-query-cursor{display:inline-block;width:3px;height:37px;background:#E6A82F;vertical-align:-6px;margin-left:5px}
+    #beat-2-query-controls{position:absolute;left:38px;right:38px;bottom:28px;border-top:1px solid #DCE1DE;padding-top:22px;display:flex;align-items:center;gap:18px}
+    #beat-2-query-domain{height:52px;padding:0 20px;border:1px solid #DCE1DE;border-radius:7px;display:flex;align-items:center;font-size:17px;font-weight:800;color:#102F2B;background:#F8F9F6}
+    #beat-2-query-domain b{color:#62706D;text-transform:uppercase;letter-spacing:.11em;font-size:13px;margin-right:12px}
+    #beat-2-query-status{height:52px;padding:0 20px;border-radius:7px;display:flex;align-items:center;background:#102F2B;color:#FFFFFF;font-size:16px;font-weight:800}
+    #beat-2-query-node{position:absolute;right:98px;bottom:96px;width:170px;height:170px;border:3px solid #E6A82F;border-radius:50%;background:#102F2B;color:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 16px 36px rgba(16,47,43,.25)}
+    #beat-2-query-node strong{font-size:42px;color:#E6A82F}#beat-2-query-node span{font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+    .beat-2-query-doc{position:absolute;width:72px;height:92px;border-radius:6px;background:#F8F9F6;border:2px solid #E6A82F;box-shadow:0 8px 20px rgba(16,47,43,.18);padding:13px 10px;z-index:5}
+    .beat-2-query-doc:before,.beat-2-query-doc:after{content:"";display:block;height:5px;background:#DCE1DE;margin-bottom:9px}.beat-2-query-doc:after{width:70%}
+    #beat-2-query-doc-a{left:770px;top:746px}#beat-2-query-doc-b{left:948px;top:686px}#beat-2-query-doc-c{left:1115px;top:782px}#beat-2-query-doc-d{left:1310px;top:700px}
+    #beat-2-query-path{position:absolute;left:700px;top:600px;width:760px;height:330px;overflow:visible}#beat-2-query-path path{fill:none;stroke:#E6A82F;stroke-width:3;stroke-dasharray:8 13;opacity:.55}
+  </style>
+  <div id="beat-2-query" data-composition-id="beat-2-query" data-duration="4.9" data-width="1920" data-height="1080">
+    <div id="beat-2-query-stage">
+      <div id="beat-2-query-header"><div id="beat-2-query-logo">N</div><div id="beat-2-query-product">Warehouse SOP Copilot</div><div class="beat-2-query-badge">Grounded operations</div></div>
+      <aside id="beat-2-query-sidebar"><h3>Process</h3><div class="beat-2-query-process active">Inbound receiving</div><div class="beat-2-query-process">Inventory control</div><div class="beat-2-query-process">Outbound shipping</div></aside>
+      <main id="beat-2-query-main"><div id="beat-2-query-kicker">Ask the SOP library</div><h1 id="beat-2-query-heading"><span>Operational language in.</span><span>Verified procedure out.</span></h1><div id="beat-2-query-composer"><div id="beat-2-query-input"><span id="beat-2-query-typed"></span><span id="beat-2-query-cursor" class="beat-2-query-cursor"></span></div><div id="beat-2-query-controls"><div id="beat-2-query-domain"><b>Domain</b><span>Inbound</span></div><div id="beat-2-query-status">Ready</div></div></div></main>
+      <svg id="beat-2-query-path" viewBox="0 0 760 330"><path d="M20 240 C260 250 410 265 715 177"/><path d="M210 120 C390 135 520 155 715 177"/></svg>
+      <div id="beat-2-query-doc-a" class="beat-2-query-doc"></div><div id="beat-2-query-doc-b" class="beat-2-query-doc"></div><div id="beat-2-query-doc-c" class="beat-2-query-doc"></div><div id="beat-2-query-doc-d" class="beat-2-query-doc"></div>
+      <div id="beat-2-query-node"><strong>24</strong><span>SOPs</span></div>
+    </div>
+    <script>
+      (function(){
+        var BEAT=4.9;window.__timelines=window.__timelines||{};var tl=gsap.timeline({paused:true});
+        var stage=document.getElementById('beat-2-query-stage'),typed=document.getElementById('beat-2-query-typed'),cursor=document.getElementById('beat-2-query-cursor'),domain=document.getElementById('beat-2-query-domain'),status=document.getElementById('beat-2-query-status'),node=document.getElementById('beat-2-query-node'),docs=document.querySelectorAll('#beat-2-query .beat-2-query-doc');
+        if(!stage||!typed||!cursor||!domain||!status||!node||!docs.length){window.__timelines['beat-2-query']=tl;return}
+        var query='What should happen to a damaged inbound pallet?';
+        tl.fromTo(stage,{opacity:0,y:90,rotationX:7,scale:.96},{opacity:1,y:0,rotationX:0,scale:1,duration:.72,ease:'power2.out'},0)
+          .to(stage,{scale:1.045,x:-18,duration:3.76,ease:'sine.inOut'},.72)
+          .fromTo(domain,{opacity:0,y:30,scale:.86},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.7)'},2.1)
+          .set(status,{textContent:'Searching 24 SOPs',backgroundColor:'#E6A82F',color:'#102F2B'},2.55)
+          .fromTo(node,{scale:.7,opacity:0},{scale:1,opacity:1,duration:.55,ease:'back.out(1.7)'},2.55);
+        for(var i=0;i<=query.length;i++){tl.set(typed,{textContent:query.slice(0,i)},.7+(1.8*i/query.length));}
+        tl.set(cursor,{opacity:0},1.02).set(cursor,{opacity:1},1.18).set(cursor,{opacity:0},1.36).set(cursor,{opacity:1},1.54).set(cursor,{opacity:0},1.72).set(cursor,{opacity:1},1.9).set(cursor,{opacity:0},2.08).set(cursor,{opacity:1},2.26).set(cursor,{opacity:0},2.44).set(cursor,{opacity:1},2.5)
+          .fromTo(docs,{opacity:0,scale:.72,rotation:-7},{opacity:1,scale:1,rotation:0,duration:.22,stagger:.04,ease:'back.out(1.4)'},2.55)
+          .to(docs[0],{x:490,y:-72,scale:.34,rotation:10,opacity:.15,duration:1.34,ease:'power2.in',overwrite:'auto'},2.94)
+          .to(docs[1],{x:312,y:-12,scale:.34,rotation:7,opacity:.15,duration:1.24,ease:'power2.in',overwrite:'auto'},2.98)
+          .to(docs[2],{x:144,y:-108,scale:.34,rotation:-7,opacity:.15,duration:1.14,ease:'power2.in',overwrite:'auto'},3.02)
+          .to(docs[3],{x:-48,y:-27,scale:.34,rotation:-10,opacity:.15,duration:1.04,ease:'power2.in',overwrite:'auto'},3.06)
+          .to(node,{scale:1.11,boxShadow:'0 20px 55px rgba(230,168,47,.38)',duration:.35,ease:'back.out(1.7)'},4.18)
+          .to(stage,{x:-150,opacity:0,filter:'blur(12px)',duration:.42,ease:'power4.in'},4.48);
+        window.__timelines['beat-2-query']=tl;
+      })();
+    </script>
+  </div>
+</template>

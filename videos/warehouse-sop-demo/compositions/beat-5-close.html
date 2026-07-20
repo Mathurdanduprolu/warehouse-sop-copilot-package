@@ -1,0 +1,135 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #beat-5-close {
+      width: 1920px;
+      height: 1080px;
+      position: relative;
+      overflow: hidden;
+      background: #0C2925;
+      color: #FFFFFF;
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    #beat-5-close .b5-camera { position: absolute; inset: -42px; transform-origin: 48% 49%; }
+    #beat-5-close .b5-glow {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(circle at 26% 46%, rgba(36,86,77,.82) 0, rgba(36,86,77,.35) 27%, rgba(12,41,37,0) 55%),
+        linear-gradient(135deg, #102F2B 0%, #0C2925 72%);
+    }
+    #beat-5-close .b5-grid {
+      position: absolute; inset: 0;
+      opacity: .13;
+      background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size: 72px 72px;
+      mask-image: linear-gradient(90deg, #000, transparent 72%);
+    }
+    #beat-5-close .b5-logo-wrap { position: absolute; left: 250px; top: 290px; width: 360px; height: 360px; }
+    #beat-5-close .b5-piece { position: absolute; width: 180px; height: 180px; background: #E6A82F; }
+    #beat-5-close .b5-q1 { left: 0; top: 0; border-radius: 18px 0 0 0; }
+    #beat-5-close .b5-q2 { right: 0; top: 0; border-radius: 0 18px 0 0; }
+    #beat-5-close .b5-q3 { left: 0; bottom: 0; border-radius: 0 0 0 18px; }
+    #beat-5-close .b5-q4 { right: 0; bottom: 0; border-radius: 0 0 18px 0; }
+    #beat-5-close .b5-letter {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      color: #102F2B; font-size: 236px; line-height: 1; font-weight: 900; letter-spacing: -.09em; padding-right: 18px;
+    }
+    #beat-5-close .b5-rule { position: absolute; left: 652px; top: 275px; width: 4px; height: 392px; background: #E6A82F; transform-origin: 50% 0; }
+    #beat-5-close .b5-proof { position: absolute; left: 738px; top: 275px; width: 930px; }
+    #beat-5-close .b5-line {
+      font-family: Georgia, "Times New Roman", serif; font-size: 82px; line-height: 1.12; font-weight: 700;
+      letter-spacing: -.025em; white-space: nowrap; margin-bottom: 20px;
+    }
+    #beat-5-close .b5-line strong { color: #E6A82F; font-weight: 700; }
+    #beat-5-close .b5-architecture { position: absolute; left: 250px; top: 766px; width: 1420px; height: 128px; }
+    #beat-5-close .b5-architecture svg { position: absolute; left: 0; top: 0; width: 1420px; height: 72px; overflow: visible; }
+    #beat-5-close .b5-rail { fill: none; stroke: #E6A82F; stroke-width: 3; stroke-linecap: round; }
+    #beat-5-close .b5-node-dot { fill: #0C2925; stroke: #E6A82F; stroke-width: 3; }
+    #beat-5-close .b5-nodes { position: absolute; left: 0; top: 53px; width: 1420px; display: flex; justify-content: space-between; }
+    #beat-5-close .b5-node { width: 176px; text-align: center; color: #FFFFFF; font-size: 18px; line-height: 1; font-weight: 800; letter-spacing: .04em; }
+    #beat-5-close .b5-node:first-child { text-align: left; }
+    #beat-5-close .b5-node:last-child { text-align: right; }
+    #beat-5-close .b5-footer {
+      position: absolute; left: 250px; right: 250px; bottom: 92px; padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,.22); color: #FFFFFF; font-size: 18px; line-height: 1;
+      font-weight: 800; letter-spacing: .15em; text-transform: uppercase;
+    }
+    #beat-5-close .b5-footer span { color: #E6A82F; padding: 0 11px; }
+  </style>
+
+  <div id="beat-5-close" data-composition-id="beat-5-close" data-duration="7.5" data-width="1920" data-height="1080">
+    <div class="b5-camera" id="b5-camera" data-layout-allow-overflow>
+      <div class="b5-glow" id="b5-glow"></div>
+      <div class="b5-grid" id="b5-grid"></div>
+
+      <div class="b5-logo-wrap" id="b5-logo-wrap">
+        <div class="b5-piece b5-q1" id="b5-q1"></div>
+        <div class="b5-piece b5-q2" id="b5-q2"></div>
+        <div class="b5-piece b5-q3" id="b5-q3"></div>
+        <div class="b5-piece b5-q4" id="b5-q4"></div>
+        <div class="b5-letter" id="b5-letter">N</div>
+      </div>
+
+      <div class="b5-rule" id="b5-rule"></div>
+      <div class="b5-proof">
+        <div class="b5-line" id="b5-line-1"><strong>24</strong> synthetic SOPs.</div>
+        <div class="b5-line" id="b5-line-2">Grounded answers.</div>
+        <div class="b5-line" id="b5-line-3">Visible evidence.</div>
+      </div>
+
+      <div class="b5-architecture" id="b5-architecture">
+        <svg viewBox="0 0 1420 72" aria-hidden="true">
+          <path id="b5-rail" class="b5-rail" d="M16 34 H1404" pathLength="1388"></path>
+          <circle class="b5-node-dot" id="b5-dot-1" cx="16" cy="34" r="9"></circle>
+          <circle class="b5-node-dot" id="b5-dot-2" cx="363" cy="34" r="9"></circle>
+          <circle class="b5-node-dot" id="b5-dot-3" cx="710" cy="34" r="9"></circle>
+          <circle class="b5-node-dot" id="b5-dot-4" cx="1057" cy="34" r="9"></circle>
+          <circle class="b5-node-dot" id="b5-dot-5" cx="1404" cy="34" r="9"></circle>
+        </svg>
+        <div class="b5-nodes">
+          <div class="b5-node" id="b5-node-1">Bedrock</div>
+          <div class="b5-node" id="b5-node-2">S3 Vectors</div>
+          <div class="b5-node" id="b5-node-3">Cognito</div>
+          <div class="b5-node" id="b5-node-4">Lambda</div>
+          <div class="b5-node" id="b5-node-5">CloudFront</div>
+        </div>
+      </div>
+
+      <div class="b5-footer" id="b5-footer">Warehouse SOP Copilot <span>·</span> AWS Generative AI Portfolio</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var BEAT = 7.5;
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#b5-camera", { scale: 1, x: 0, y: 0 }, { scale: 1.065, x: 18, y: -12, duration: BEAT, ease: "none" }, 0);
+      tl.fromTo("#b5-glow", { x: -36, y: 18 }, { x: 34, y: -16, duration: BEAT, ease: "sine.inOut" }, 0);
+      tl.fromTo("#b5-grid", { x: -18, y: 0 }, { x: 28, y: -14, duration: BEAT, ease: "none" }, 0);
+
+      tl.fromTo("#b5-q1", { x: -150, y: -120, rotation: -12, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: .7, ease: "back.out(1.55)" }, 0);
+      tl.fromTo("#b5-q2", { x: 150, y: -120, rotation: 12, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: .7, ease: "back.out(1.55)" }, .04);
+      tl.fromTo("#b5-q3", { x: -150, y: 120, rotation: 12, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: .7, ease: "back.out(1.55)" }, .08);
+      tl.fromTo("#b5-q4", { x: 150, y: 120, rotation: -12, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: .7, ease: "back.out(1.55)" }, .12);
+      tl.fromTo("#b5-letter", { opacity: 0, scale: .78 }, { opacity: 1, scale: 1, duration: .42, ease: "back.out(1.8)" }, .46);
+      tl.fromTo("#b5-rule", { scaleY: 0 }, { scaleY: 1, duration: .55, ease: "power3.out" }, .52);
+
+      tl.fromTo("#b5-line-1", { x: 150, opacity: 0, filter: "blur(12px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: .72, ease: "power3.out" }, .65);
+      tl.fromTo("#b5-line-2", { x: 150, opacity: 0, filter: "blur(12px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: .72, ease: "power3.out" }, 1.15);
+      tl.fromTo("#b5-line-3", { x: 150, opacity: 0, filter: "blur(12px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: .72, ease: "power3.out" }, 1.65);
+
+      tl.fromTo("#b5-rail", { strokeDasharray: 1388, strokeDashoffset: 1388 }, { strokeDashoffset: 0, duration: .9, ease: "power2.inOut" }, 1.9);
+      tl.fromTo("#b5-dot-1, #b5-dot-2, #b5-dot-3, #b5-dot-4, #b5-dot-5", { scale: 0, transformOrigin: "center center" }, { scale: 1, duration: .32, stagger: .16, ease: "back.out(1.8)" }, 2.08);
+      tl.fromTo("#b5-node-1, #b5-node-2, #b5-node-3, #b5-node-4, #b5-node-5", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: .38, stagger: .16, ease: "power2.out" }, 2.18);
+      tl.fromTo("#b5-footer", { y: 38, opacity: 0 }, { y: 0, opacity: 1, duration: .68, ease: "power3.out" }, 2.7);
+
+      tl.fromTo("#b5-logo-wrap", { y: 0 }, { y: -16, duration: 4.08, ease: "sine.inOut" }, 3.42);
+      tl.fromTo("#b5-architecture", { x: 0 }, { x: 18, duration: 4.08, ease: "sine.inOut" }, 3.42);
+      tl.fromTo("#b5-letter", { textShadow: "0 0 0 rgba(230,168,47,0)" }, { textShadow: "0 0 30px rgba(230,168,47,.28)", duration: 4.08, ease: "sine.inOut" }, 3.42);
+
+      window.__timelines["beat-5-close"] = tl;
+    })();
+  </script>
+</template>
